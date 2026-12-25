@@ -33,3 +33,9 @@ Zasady te nie zastępują regulaminów szkoły, przepisów prawa ani procedur oc
 - Nie publikuj danych osobowych ani materiałów, do których nie masz prawa.
 
 Treści należy aktualizować, gdy zmieniają się źródła, standardy lub praktyka. Historia zmian powinna pozwalać zrozumieć, co i dlaczego zostało poprawione.
+
+## First pattern to loop
+
+Nieprzetworzony tekst wejściowy, zapisany bez interpretowania jako działający kod:
+
+[`firstpatterntoloop.input`](firstpatterntoloop.input)
