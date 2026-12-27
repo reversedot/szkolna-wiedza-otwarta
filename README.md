@@ -1,5 +1,7 @@
 # Otwarta wiedza szkolno-naukowa
 
+Working from Jasmina School OPGirl Control with School Open Project to Communitivity with nolimited code assetting with everyall types and human in Project unique ideas is Creativity without compatability Station and Devices or geoitentioning of legacy without Integrity code issues lookalike 
+
 ## Cel
 
 To miejsce służy do wspólnego tworzenia, sprawdzania i udostępniania wiedzy związanej ze szkołą, nauką, projektami edukacyjnymi i komunikacją. Mogą współpracować tu uczniowie, opiekunowie, nauczyciele i inne osoby z różnych krajów. Treści mają być zrozumiałe, dostępne publicznie i możliwe do poprawiania.
