@@ -73,3 +73,7 @@ fochar&inlineiri&+s
 ╌┄┈
 &⟦042:25·8X·IZ·…·V0·3Z⟧
 ⸎ identify &&+focharin&
+
+## Jasmina
+
+Nazwa **Jasmina** prowadzi do [pełnej notatki tekstowej](JASMINA.md), która zawiera materiał roboczy opublikowany bez zmiany treści. GitHub nie pozwala na pełne, niezawodne rozwijanie tak długiego tekstu wyłącznie przez najechanie myszą; dostępne są rozwijana zakładka i zwykły link.
