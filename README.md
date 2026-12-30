@@ -40,6 +40,8 @@ Treści należy aktualizować, gdy zmieniają się źródła, standardy lub prak
 
 Materiał dla grup szkolnych i pozaszkolnych: [Rozmowa, obserwacja i wspólna wiedza](rozmowa-obserwacja-i-wspolna-wiedza.md). Obejmuje dwa powiązane tematy: zmiany postrzegania zjawisk w rozmowie oraz komunikację uczniów i współpracę między językami. Temat ma charakter ogólny i otwarty; języki są traktowane jako sposoby wzajemnego rozumienia, nie jako kryterium pierwszeństwa. Oryginalny tekst zgłoszenia zachowano w [pliku źródłowym](polecenie-rozmowa-i-wspolna-wiedza.txt).
 
+Niezmodyfikowana kopia kolejnych tekstów poleceń użytkownika jest dostępna w [jednym załączniku](kopie-czatu-polecenia.txt).
+
 ## First pattern to loop
 
 Nieprzetworzony tekst wejściowy, zapisany bez interpretowania jako działający kod:
